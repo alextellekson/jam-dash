@@ -1,0 +1,4 @@
+dash==2.14.0
+music21==9.1.0
+fretboardgtr==0.2.7
+gunicorn==21.2.0
